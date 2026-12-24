@@ -6,7 +6,7 @@
 
 A server of notebooks with ressources coming from ige-calcul5-7 has been deployed and is accessible for anyone with agalan account at the address : https://ige-jupyterhub.univ-grenoble-alpes.fr/
 
-As for ige-calcul1-4 , you will need to access the jupyterhub using an ssh tunnel
+As for ige-calcul1-4 , you will need to access the jupyterhub using an ssh tunnel [Connect to jupyterhub on  the clusters](./ige-jupyter-notebook.md)
 
 First, you will be asked for your agalan login/password :
 
