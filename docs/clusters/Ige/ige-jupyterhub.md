@@ -13,6 +13,9 @@ From the jupyterhub main page, you can access to 3 mains links,the jupyterhub se
 
 ![](images/jupyterhubwelcomepage.PNG)
 
+For now the statistics are only available within  the jupyter notebook
+
+![](images/statsfromjupyter.PNG)
 
 If you connect to the server, you will be asked for your agalan login/password :
 
