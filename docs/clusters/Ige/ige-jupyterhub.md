@@ -4,11 +4,13 @@
 
 ## Access the server
 
-A server of notebooks with ressources coming from ige-calcul1-7 has been deployed and is accessible for anyone with agalan account at the address : https://ige-jupyterhub.univ-grenoble-alpes.fr/
+A server of notebooks with ressources coming from ige-calcul5-7 has been deployed and is accessible for anyone with agalan account at the address : https://ige-jupyterhub.univ-grenoble-alpes.fr/
+
+As for ige-calcul1-4 , you will need to access the jupyterhub using an ssh tunnel
 
 First, you will be asked for your agalan login/password :
 
-![](images/connexion.png)
+![](images/jupyterhubconnexion.PNG)
 
 Then the landing page looks like this :
 
