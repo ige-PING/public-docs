@@ -8,7 +8,13 @@ A server of notebooks with ressources coming from ige-calcul5-7 has been deploye
 
 As for ige-calcul1-4 , you will need to access the jupyterhub using an ssh tunnel [Connect to jupyterhub on  the clusters](ige-jupyter-notebook.md)
 
-First, you will be asked for your agalan login/password :
+
+From the jupyterhub main page, you can access to 3 mains links,the jupyterhub server, the doc and the cluster statistics ( cpu/gpu hours consumed per group/user)
+
+![](images/jupyterhubwelcomepage.PNG)
+
+
+If you connect to the server, you will be asked for your agalan login/password :
 
 ![](images/jupyterhubconnexion.PNG)
 
